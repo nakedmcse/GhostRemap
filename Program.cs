@@ -144,6 +144,18 @@ class Program
             Key(SC_M, SCANCODE | KEYEVENTF_KEYUP)
         };
         SendInput((uint)up.Length, up, Marshal.SizeOf<INPUT>());
+        Thread.Sleep(200);
+        
+        SendInput((uint)downDodge.Length, downDodge, Marshal.SizeOf<INPUT>());
+        Thread.Sleep(10);
+        SendInput((uint)downHeavy.Length, downHeavy, Marshal.SizeOf<INPUT>());
+        Thread.Sleep(10);
+        SendInput((uint)up.Length, up, Marshal.SizeOf<INPUT>());
+        Thread.Sleep(200);
+        
+        SendInput((uint)downDodge.Length, downDodge, Marshal.SizeOf<INPUT>());
+        Thread.Sleep(10);
+        SendInput((uint)up.Length, up, Marshal.SizeOf<INPUT>());
     }
 
     static void SendAC()
